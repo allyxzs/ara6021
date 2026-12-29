@@ -1,0 +1,33 @@
+{
+ "n": 6021,
+ "name": "Public Services Planner",
+ "function": "Schedule of public services and offices",
+ "palette": "#ee964b",
+ "layout": "barn",
+ "port": 60210,
+ "defaults": [
+  68.0,
+  17.0,
+  1.0,
+  10.0
+ ],
+ "result": [
+  51.0,
+  5.1,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned public service errands",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M16 40 L60 20 L104 40 M26 52 v34 M46 52 v34 M74 52 v34 M94 52 v34 M16 96 h88\" fill=\"none\" stroke=\"#ee964b\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+}
