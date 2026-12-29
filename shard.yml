@@ -1,0 +1,10 @@
+name: ara6021
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Public Services Planner — Schedule of public services and offices (ARA 6021, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6021:
+    main: src/main.cr
